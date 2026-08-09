@@ -1,0 +1,30 @@
+product_category,product_type,Revenue
+Bakery,Biscotti,19793.53
+Bakery,Pastry,25655.99
+Bakery,Scone,36866.12
+Branded,Clothing,6163.0
+Branded,Housewares,7444.0
+Coffee,Barista Espresso,91406.2
+Coffee,Drip coffee,31984.0
+Coffee,Gourmet brewed coffee,70034.6
+Coffee,Organic brewed coffee,37746.5
+Coffee,Premium brewed coffee,38781.15
+Coffee beans,Espresso Beans,5560.25
+Coffee beans,Gourmet Beans,6798.0
+Coffee beans,Green beans,1340.0
+Coffee beans,House blend Beans,3294.0
+Coffee beans,Organic Beans,8509.5
+Coffee beans,Premium Beans,14583.5
+Drinking Chocolate,Hot chocolate,72416.0
+Flavours,Regular syrup,6084.8
+Flavours,Sugar free syrup,2324.0
+Loose Tea,Black tea,2711.85
+Loose Tea,Chai tea,4301.25
+Loose Tea,Green tea,1470.75
+Loose Tea,Herbal tea,2729.75
+Packaged Chocolate,Drinking Chocolate,2728.04
+Packaged Chocolate,Organic Chocolate,1679.6
+Tea,Brewed Black tea,47932.0
+Tea,Brewed Chai tea,77081.95
+Tea,Brewed Green tea,23852.5
+Tea,Brewed herbal tea,47539.5
